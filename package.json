@@ -1,0 +1,13 @@
+{
+  "name": "diamond-bidding-system",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Diamond Bidding System - Monorepo",
+  "scripts": {
+    "install:all": "npm install --prefix backend && npm install --prefix frontend",
+    "backend": "npm run dev --prefix backend",
+    "frontend": "npm run dev --prefix frontend",
+    "seed": "npm run seed --prefix backend",
+    "build": "npm run build --prefix backend && npm run build --prefix frontend"
+  }
+}
